@@ -130,6 +130,14 @@ true
 - The rules take normal marginals and messages on `y`, `θ` and `x` and a gamma-like marginal on
   `γ` (anything with a mean, and a mean of the logarithm for the energy).
 
+## Credits
+
+Albert Podusenko ([@albertpod](https://github.com/albertpod)) proposed the `SoftDot` node as a
+special case of his `AR` node, in
+[ReactiveMP.jl#231](https://github.com/ReactiveBayes/ReactiveMP.jl/issues/231). Tim Nisslbeck
+([@abpolym](https://github.com/abpolym)) first implemented it in ReactiveMP, in
+[ReactiveMP.jl#305](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/305).
+
 ## API
 
 The node and its alias, the name an RxInfer model writes:
