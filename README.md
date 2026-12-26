@@ -30,3 +30,13 @@ import Pkg; Pkg.add("SoftDotMessagePassingRules")
   must be selected by some test. `make test test_args="name:rules"` selects items by tag, by
   name or by file; `make help` lists the other targets.
 - Julia 1.10 or later. MIT licence.
+
+## Credits
+
+Albert Podusenko ([@albertpod](https://github.com/albertpod)) proposed the `SoftDot` node as a
+special case of his `AR` node, in
+[ReactiveMP.jl#231](https://github.com/ReactiveBayes/ReactiveMP.jl/issues/231). Tim Nisslbeck
+([@abpolym](https://github.com/abpolym)) first implemented it in ReactiveMP, in
+[ReactiveMP.jl#305](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/305), and Albert added its
+structured variational rules in
+[ReactiveMP.jl#404](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/404).
