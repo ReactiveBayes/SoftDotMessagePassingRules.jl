@@ -136,9 +136,7 @@ Albert Podusenko ([@albertpod](https://github.com/albertpod)) proposed the `Soft
 special case of his `AR` node, in
 [ReactiveMP.jl#231](https://github.com/ReactiveBayes/ReactiveMP.jl/issues/231). Tim Nisslbeck
 ([@abpolym](https://github.com/abpolym)) first implemented it in ReactiveMP, in
-[ReactiveMP.jl#305](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/305), and Albert added its
-structured variational rules in
-[ReactiveMP.jl#404](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/404).
+[ReactiveMP.jl#305](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/305).
 
 ## API
 
